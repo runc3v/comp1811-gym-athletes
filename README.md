@@ -36,7 +36,7 @@ name,weight,sessions,training_plan
 Requires Python 3.10+ and no external packages.
 
 ```bash
-git clone https://github.com/<your-username>/comp1811-gym-athletes.git
+git clone https://github.com/runc3v/comp1811-gym-athletes.git
 cd comp1811-gym-athletes
 python3 main.py
 ```
